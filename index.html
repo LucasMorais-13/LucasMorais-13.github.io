@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nolden Studios</title>
+  <meta name="description" content="Nolden Studios — estúdio independente de jogos. Criadores de Ataque dos Aliados.">
+  <style>
+    :root {
+      --bg: #1c1f17;
+      --card: #262a1f;
+      --line: #3a3f2e;
+      --text: #ece8d9;
+      --muted: #b3ad98;
+      --gold: #d9a93b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 48px 20px;
+    }
+    main { width: 100%; max-width: 640px; }
+    header { text-align: center; margin-bottom: 40px; }
+    .star {
+      width: 72px; height: 72px; margin: 0 auto 16px;
+      background: var(--gold);
+      clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    }
+    h1 { font-size: 2rem; letter-spacing: 0.04em; }
+    .tagline { color: var(--muted); margin-top: 4px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .card h2 { font-size: 1.3rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); margin-bottom: 16px; }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: #1c1f17;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      margin: 4px 8px 4px 0;
+    }
+    .btn.secondary {
+      background: transparent;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+    }
+    ul.links { list-style: none; }
+    ul.links li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+    ul.links li:last-child { border-bottom: none; }
+    ul.links a { color: var(--gold); text-decoration: none; }
+    ul.links span { color: var(--muted); display: block; font-size: 0.9rem; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="star" aria-hidden="true"></div>
+      <h1>Nolden Studios</h1>
+      <p class="tagline">Estúdio independente de jogos</p>
+    </header>
+
+    <section class="card">
+      <h2>Ataque dos Aliados</h2>
+      <p>Jogo de estratégia ambientado na Segunda Guerra Mundial. Comande suas tropas, capture as bandeiras inimigas e leve os Aliados à vitória.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.noldenstudios.ataquedosaliados">Baixar no Google Play</a>
+      <a class="btn secondary" href="https://lucasmorais-13.github.io/politica-ataque-dos-aliados/">Política de privacidade</a>
+    </section>
+
+    <section class="card">
+      <h2>Contato</h2>
+      <ul class="links">
+        <li>
+          <span>E-mail</span>
+          <a href="mailto:noldenstudios@gmail.com">noldenstudios@gmail.com</a>
+        </li>
+        <li>
+          <span>Instagram</span>
+          <a href="https://www.instagram.com/noldenstudios">@noldenstudios</a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>© 2026 Nolden Studios</footer>
+  </main>
+</body>
+</html>
